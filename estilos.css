@@ -1,0 +1,105 @@
+/* Estilos para tablas */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 20px 0;
+    background: white;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+th, td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+th {
+    background-color: #4e73df;
+    color: white;
+    font-weight: bold;
+}
+
+tr:nth-child(even) {
+    background-color: #f8f9fc;
+}
+
+tr:hover {
+    background-color: #e8f0fe;
+}
+
+/* Estilos para contenedor más grande en páginas con tablas */
+.contenedor-grande {
+    background: white;
+    width: 95%;
+    max-width: 1200px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+    margin: 20px auto;
+}
+
+/* Estilos para mensajes informativos */
+.nota-info {
+    background: #e7f3ff;
+    padding: 15px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+    border-left: 4px solid #4e73df;
+    color: #333;
+}
+
+/* Estilos para textos pequeños */
+small {
+    display: block;
+    color: #666;
+    font-size: 12px;
+    margin-top: -10px;
+    margin-bottom: 15px;
+}
+
+/* Estilos para roles */
+.rol-admin {
+    color: #d32f2f;
+    font-weight: bold;
+}
+
+.rol-maestro {
+    color: #1976d2;
+    font-weight: bold;
+}
+
+.sin-vinculacion {
+    color: #999;
+    font-style: italic;
+}
+
+/* Estilos para centrar texto */
+.text-center {
+    text-align: center;
+}
+
+/* Estilos para enlaces tipo botón */
+.btn-volver {
+    display: inline-block;
+    margin-top: 15px;
+    text-decoration: none;
+    color: #4e73df;
+    font-weight: bold;
+}
+
+.btn-volver:hover {
+    text-decoration: underline;
+}
+
+/* Ajuste para el contenedor original cuando se usa en páginas con tablas */
+.contenedor {
+    background: white;
+    width: 400px;
+    padding: 25px;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+/* Para páginas que necesitan más ancho, usarás la clase contenedor-grande */
